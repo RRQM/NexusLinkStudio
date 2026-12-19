@@ -2,19 +2,31 @@
 
 面向通信调试、工业协议联调、通讯组态（HMI）、自动化测试与 AI 辅助协作的桌面工作台。
 
-[![NexusLinkStudio](https://img.shields.io/badge/NexusLinkStudio-%E9%80%9A%E4%BF%A1%E8%B0%83%E8%AF%95%E5%B7%A5%E4%BD%9C%E5%8F%B0-00AEEF?style=for-the-badge)](https://github.com/RRQM/NexusLinkStudio)
-[![Free](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E4%BD%BF%E7%94%A8-Free-22C55E?style=for-the-badge)](https://github.com/RRQM/NexusLinkStudio)
+[![NexusLinkStudio](https://img.shields.io/badge/NexusLinkStudio-%E9%80%9A%E4%BF%A1%E8%B0%83%E8%AF%95%E5%B7%A5%E4%BD%9C%E5%8F%B0-00AEEF?style=for-the-badge)](https://nexuslinkstudio.net/)
+[![Official Site](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-nexuslinkstudio.net-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nexuslinkstudio.net/)
+[![Free](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E4%B8%8B%E8%BD%BD-Free-22C55E?style=for-the-badge)](https://nexuslinkstudio.net/)
 [![Closed Source](https://img.shields.io/badge/%E4%B8%8D%E5%BC%80%E6%BA%90-Closed%20Source-F97316?style=for-the-badge)](https://github.com/RRQM/NexusLinkStudio)
 [![.NET](https://img.shields.io/badge/.NET-11-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Avalonia](https://img.shields.io/badge/Avalonia-12-8B5CF6?style=for-the-badge)](https://avaloniaui.net/)
 [![TouchSocket](https://img.shields.io/badge/TouchSocket-%E9%80%9A%E4%BF%A1%E5%BC%95%E6%93%8E-2563EB?style=for-the-badge)](https://touchsocket.net/)
 [![QQ Group](https://img.shields.io/badge/QQ%E7%BE%A4-%E5%8A%A0%E5%85%A5%E4%BA%A4%E6%B5%81-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white)](https://qm.qq.com/q/QYRKIcHqkq)
 
-[GitHub](https://github.com/RRQM/NexusLinkStudio) · [Gitee](https://gitee.com/RRQM_Home/NexusLinkStudio)
+[官网](https://nexuslinkstudio.net/) · [GitHub](https://github.com/RRQM/NexusLinkStudio) · [Gitee](https://gitee.com/RRQM_Home/NexusLinkStudio)
 
 NexusLinkStudio 不只是一个“打开端口、发送文本、看看回包”的调试助手。它更像一个可以长时间陪在开发现场的通信实验室：覆盖 TCP、UDP、串口、命名管道、WebSocket、MQTT、HTTP、CoAP、Modbus、S7、CAN、Redis、SSH、SMB、SEMI HSMS 等常见通信与工业协议场景，内置消息录制与回放、消息筛选、消息模板、消息脚本与连接脚本、变量视图、自动回复、通信流程积木、图表分析、通讯组态（HMI）与三维场景、实时报告、设备隧道共享、全局资源中心与在线资源市场、快捷工具、内置 AI Agent 与 MCP 服务，让协议调试从一次性的手工操作，变成可复现、可沉淀、可自动化、可由 AI 协作的工作流。
 
 项目基于 .NET 11、Avalonia 12、TouchSocketPro 构建，采用模块化架构，提供现代化桌面 UI、可保存的配置文件、可扩展的通信组件、跨平台应用发布能力和面向 AI 工具的 MCP 接口。
+
+## 官方网站与联系
+
+- 官方网站：https://nexuslinkstudio.net/
+- 作者：若汝棋茗
+- QQ：505554090
+- QQ 群：[点击加入交流](https://qm.qq.com/q/QYRKIcHqkq)
+- GitHub：https://github.com/RRQM/NexusLinkStudio
+- Gitee：https://gitee.com/RRQM_Home/NexusLinkStudio
+
+下载安装包、查看更新日志、了解授权与购买方案，或以企业集成、定制开发、商业合作、离线分发、特殊授权等事宜联系作者，均可通过官方网站进行。
 
 ## 能力图标
 
@@ -473,14 +485,15 @@ NexusLinkStudio 的核心配置都可以落盘保存。常见扩展名如下：
 
 ## 获取与使用
 
-NexusLinkStudio 目前不是开源软件，但可以免费使用。
+NexusLinkStudio 目前不是开源软件，但可以免费下载。
 
-你可以通过项目主页获取发布信息、使用说明和后续更新：
+你可以通过官方网站与项目主页获取发布信息、使用说明和后续更新：
 
+- 官方网站: https://nexuslinkstudio.net/
 - GitHub: https://github.com/RRQM/NexusLinkStudio
 - Gitee: https://gitee.com/RRQM_Home/NexusLinkStudio
 
-Windows 用户可通过 Microsoft Store、Setup 安装包或便携版使用；Linux 与 macOS 提供对应安装包。如果你希望反馈问题、提出建议、交流使用场景或关注新版本，可以优先通过 GitHub / Gitee 仓库入口进行。
+Windows 用户可通过 Microsoft Store、Setup 安装包或便携版使用；Linux 与 macOS 提供对应安装包。如果你希望反馈问题、提出建议、交流使用场景或关注新版本，可以优先通过官方网站或 GitHub / Gitee 仓库入口进行。
 
 ## 适合谁使用
 
@@ -786,18 +799,13 @@ NexusLinkStudio 特别适合：
 
 ## 授权说明
 
-NexusLinkStudio 目前免费提供给用户使用，但软件本身不开源。未经授权，请不要反编译、逆向、二次打包、修改后分发，或将其作为其他产品的一部分重新发布。
+NexusLinkStudio 目前免费提供给用户下载，但软件本身不开源。未经授权，请不要反编译、逆向、二次打包、修改后分发，或将其作为其他产品的一部分重新发布。
 
-如果你有企业集成、定制开发、商业合作、离线分发或特殊授权需求，可以通过项目主页联系作者。
-
-## 作者与交流
-
-- 作者：若汝棋茗
-- QQ：505554090
-- QQ 群：[点击加入交流](https://qm.qq.com/q/QYRKIcHqkq)
+如果你有企业集成、定制开发、商业合作、离线分发或特殊授权需求，可以通过官方网站（https://nexuslinkstudio.net/）联系作者。
 
 ## 相关链接
 
+- 官方网站: https://nexuslinkstudio.net/
 - GitHub: https://github.com/RRQM/NexusLinkStudio
 - Gitee: https://gitee.com/RRQM_Home/NexusLinkStudio
 - TouchSocket: https://touchsocket.net/
